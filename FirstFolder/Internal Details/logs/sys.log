@@ -1,0 +1,3 @@
+echo "Error: Disk full" >> sys.log
+echo "Info: Backup completed" >> sys.log
+echo "Warning: CPU high" >> sys.log
